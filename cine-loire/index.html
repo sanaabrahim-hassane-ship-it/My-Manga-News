@@ -1,11 +1,14 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Ciné Loire, le petit cinéma associatif d'Orléans : programme, tarifs et réservation.">
+  <meta name="description"
+    content="Ciné Loire, le petit cinéma associatif d'Orléans : programme, tarifs et réservation.">
   <title>Ciné Loire - Le petit cinéma d'Orléans</title>
 </head>
+
 <body>
 
   <header>
@@ -26,7 +29,8 @@
     <article>
       <h2>Le film de la semaine : Les Pieds dans la Loire</h2>
       <p>Publié le <time datetime="2026-12-01">1er décembre 2026</time></p>
-      <p>Une comédie tournée à Orléans, avec des figurants de la ville. Avant-première samedi en présence de l'équipe.</p>
+      <p>Une comédie tournée à Orléans, avec des figurants de la ville. Avant-première samedi en présence de l'équipe.
+      </p>
     </article>
 
     <section id="programme">
@@ -50,53 +54,67 @@
           <p>Thriller · 1h54</p>
           <span class="badge">18h15</span>
           <span class="badge">22h00</span>
-        </article classe="carte">
+        </article>
       </div>
     </section>
 
-    <section>
+    <section id="tarifs">
       <h2>Tarifs</h2>
       <!-- À toi 2 -->
       <table>
-        <tr>
-          <td>Public</td>
-          <td>Quand ?</td>
-          <td>Prix</td>
-        </tr>
-        <tr>
-          <td>Plein tarif</td>
-          <td>Tous les jours</td>
-          <td>9 €</td>
-        </tr>
-        <tr>
-          <td>Étudiant</td>
-          <td>Du lundi au jeudi</td>
-          <td>5 €</td>
-        </tr>
-        <tr>
-          <td>Moins de 14 ans</td>
-          <td>Tous les jours</td>
-          <td>4,50 €</td>
-        </tr>
+        <caption>Prix d'une place, toutes séances</caption>
+        <thead>
+          <tr>
+            <th scope="col">Public</th>
+            <th scope="col">Quand ?</th>
+            <th scope="col">Prix</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Plein tarif</th>
+           <td>Tous les jours</td>
+            <td><span class="prix">9 €</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Étudiant</th>
+            <td>Du lundi au jeudi</td>
+            <td><span class="prix">5 €</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Moins de 14 ans</th>
+            <td>Tous les jours</td>
+            <td><span class="prix">4,50 €</span></td>
+          </tr>
+        </tbody>
       </table>
     </section>
 
-    <section>
+    <section id="reservation">
       <h2>Réserver</h2>
       <!-- À toi 3 et 4 -->
       <form action="/reserver" method="post">
-        Nom
+
+        <label for="nom">Nom</label>
         <input type="text" id="nom" name="nom">
-        E-mail
-        <input type="text" id="email" name="email">
-        Date
-        <input type="text" id="date" name="date">
-        Nombre de places
-        <input type="text" id="places" name="places">
-        Message
-        <input type="text" id="message" name="message">
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date">
+
+        <label for="places">Nombre de places</label>
+        <input type="number" id="places" name="places">
+
+        <label for="message">Message</label>
+        <textarea name="message" id="message"></textarea>
+        <button type="submit">Réserver</button>
+
+        <input type="checkbox" id="lettre" name="lettre">
+        <label for="lettre">Recevoir le programme</label>
+
       </form>
-      <button>Réserver</button>
     </section>
 
     <aside>
@@ -107,8 +125,10 @@
 
   <footer>
     <address>Ciné Loire · 3 rue du Cinéma · 45000 Orléans</address>
-    <p><a href="mentions.html">Mentions légales</a> · <a href="mailto:contact@cine-loire.fr">contact@cine-loire.fr</a></p>
+    <p><a href="mentions.html">Mentions légales</a> · <a href="mailto:contact@cine-loire.fr">contact@cine-loire.fr</a>
+    </p>
   </footer>
 
 </body>
+
 </html>
