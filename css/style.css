@@ -2,15 +2,11 @@
   box-sizing: border-box;
 }
 
-a {
-    text-decoration: none;
-    color: rgb(0, 0, 0);
-}
-
 body {
   margin: 0;
   font-family: Verdana, sans-serif;
-  color: #050505;
+  color: #ffffff;
+  background-color: #050505;
 }
 
 header{
@@ -19,6 +15,22 @@ header{
     align-items: center;
     background-color: rgba(86, 84, 82, 0.649);
     padding: 10px 145px;
+    height: 86px;
+}
+
+a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+button > a {
+    color: rgb(4, 4, 4);
+    text-decoration: none;
+}
+
+nav > ul > li > a {
+    color: rgb(4, 4, 4);
+    text-decoration: none;
 }
 
 main {
@@ -51,7 +63,9 @@ li {
     display: flex;
     align-items: center;
     background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45));
+    box-shadow: 0 8px 24px rgba(255, 249, 249, 0.847);
     border-radius: 16px;
+    margin-bottom: 16px;
 }
 
 .text_hero {
@@ -77,17 +91,41 @@ li {
     font-weight: bold;
 }
 
+.text_recommendation {
+    display: flex;
+    justify-content: space-between;
+}
+
 .recommendation {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     list-style: none;
     text-decoration-style: none;
     gap: 18px;
-    border-radius: 24px;
+
 }
 
 article {
-    padding: 30px 0;
+    border-radius: 24px;
+    width: 280px;
+    height: 350px;
+    box-shadow: 8px 8px 0 rgba(255, 249, 249, 0.847);
+}
+
+.blue_lock {
+    background-image: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+}
+
+.death_note {
+    background-image: linear-gradient(90deg,rgba(36, 2, 2, 1) 0%, rgba(153, 3, 3, 1) 35%, rgba(18, 2, 2, 1) 100%);
+}
+
+.jujutsu_kaisen {
+    background-image: linear-gradient(90deg,rgba(36, 2, 2, 1) 0%, rgba(108, 3, 153, 1) 35%, rgba(18, 2, 2, 1) 100%);;
+}
+
+.tomodachi_game {
+    background-image: linear-gradient(90deg,rgba(36, 26, 0, 1) 0%, rgba(125, 94, 9, 1) 42%, rgba(199, 148, 8, 1) 100%);
 }
 
 
