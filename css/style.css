@@ -13,13 +13,12 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: rgba(86, 84, 82, 0.649);
     padding: 10px 145px;
     height: 86px;
 }
 
 a {
-    color: rgb(255, 255, 255);
+    color: #ffe647;
     text-decoration: none;
 }
 
@@ -29,7 +28,7 @@ button > a {
 }
 
 nav > ul > li > a {
-    color: rgb(4, 4, 4);
+    color: #000000;
     text-decoration: none;
 }
 
@@ -53,7 +52,7 @@ nav > ul {
 li {
     font-weight: bold;
     display: inline-block;
-    background-color: rgb(245, 239, 234);
+    background-color: #ffe647;
     border-radius: 10px;
     padding: 12px;
     font-size: 13px;
@@ -85,7 +84,7 @@ li {
 }
 .bouton_hero > button {
     font-size: 16px;
-    background-color: rgb(245, 239, 234);
+    background-color: #ffe647;
     border-radius: 10px;
     padding: 12px;
     font-weight: bold;
@@ -110,24 +109,14 @@ article {
     width: 280px;
     height: 350px;
     box-shadow: 8px 8px 0 rgba(255, 249, 249, 0.847);
+    background: linear-gradient(90deg,rgba(23, 18, 1, 1) 0%, rgba(117, 104, 0, 1) 35%, rgba(255, 230, 71, 1) 100%);
 }
 
-.blue_lock {
-    background-image: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+.saviez-vous > p {
+    background-color: rgb(71, 69, 69);
+    padding: 16px;
+    align-items: center;
 }
-
-.death_note {
-    background-image: linear-gradient(90deg,rgba(36, 2, 2, 1) 0%, rgba(153, 3, 3, 1) 35%, rgba(18, 2, 2, 1) 100%);
-}
-
-.jujutsu_kaisen {
-    background-image: linear-gradient(90deg,rgba(36, 2, 2, 1) 0%, rgba(108, 3, 153, 1) 35%, rgba(18, 2, 2, 1) 100%);;
-}
-
-.tomodachi_game {
-    background-image: linear-gradient(90deg,rgba(36, 26, 0, 1) 0%, rgba(125, 94, 9, 1) 42%, rgba(199, 148, 8, 1) 100%);
-}
-
 
 
 
