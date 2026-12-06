@@ -1,66 +1,61 @@
+* {
+  box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+body {
+  margin: 0;
+  font-family: Verdana, sans-serif;
+  color: #050505;
+}
 
 header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0 20px;
-    margin: 20px;
-    color: rgb(240, 235, 231);
-    background-color: rgba(244, 228, 209, 0.666);
-}
-
-body {
-    background-color: rgb(255, 214, 167);
-}
-.logo {
-    font-family: cursive;
-    font-weight: bold;
-    display: flex;
-    gap: 16px;
-    padding: 34px 0;
-    color: rgb(255, 255, 255);
-    text-shadow: 5px 5px 5px #f99828;
-}
-h1 > strong{
-    font-weight: bold;
-    color: #000000;
-}
-nav > ul {
-    display: flex; 
-    gap: 26px;
-    text-decoration: none;
-    font-size: 14px;
-    list-style: none;
-}
-
-nav > ul > li {
-    font-weight: bold;
-    display: inline-block;
-    background-color: rgb(245, 239, 234);
-    border-radius: 12px;
-    padding: 8px;
-}
-
-nav > ul > li > a {
-    text-decoration: none;
-    color: rgb(0, 0, 0);
+    background-color: rgba(255, 168, 92, 0.649);
+    padding: 10px 145px;
 }
 
 main {
-    max-width: 1200px;
-    margin:50px auto;
+    padding: 30px 145px;
+}
+
+.titre {
+    align-items: center;
+    font-family: cursive;
+    font-weight: bold;
+    font-size: 28px;
+}
+
+nav > ul {
+    display: flex; 
+    gap: 16px;
+    list-style: none;
+}
+
+li {
+    font-weight: bold;
+    display: inline-block;
+    background-color: rgb(245, 239, 234);
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 13px;
 }
 
 .hero {
-    border-radius: 30px;
+    border-radius: 25px;
     background-size:cover;
     background-position: center;
-    padding: 0 34px;
     height: 400px;
     background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
                     url("../img/banniere.jpg");
 }
-
+/*
 .recommendation {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -68,7 +63,7 @@ main {
     text-decoration-style: none;
     gap: 6px;
     border-radius: 24px;
-}
+}*/
 
 
 
