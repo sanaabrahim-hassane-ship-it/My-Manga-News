@@ -23,7 +23,17 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-image: url(../image_test2.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url(../image_test2.jpg);
+}
+footer {
+    width: 100%;
+    padding: 0 34px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffe647;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url(../image_test2.jpg);
+    font-weight: bold;
 }
 
 a {
@@ -42,7 +52,9 @@ nav > ul > li > a {
 }
 
 main {
-    padding: 30px;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 20px;
 }
 
 .titre {
@@ -132,6 +144,14 @@ div > h2 {
     display: flex;
     justify-content: center;
 }
+
+.reseaux {
+  list-style: none;
+  padding: 0;
+  color: black;
+}
+
+
 
 
 
