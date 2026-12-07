@@ -2,6 +2,10 @@
   box-sizing: border-box;
 }
 
+img {
+    max-width: 100%;
+}
+
 body {
   margin: 0;
   font-family: Verdana, sans-serif;
@@ -10,11 +14,12 @@ body {
 }
 
 header{
+    width: 100%;
+    padding: 0 34px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 145px;
-    height: 86px;
+    background-image: url(../image_test2.jpg);
 }
 
 a {
@@ -33,16 +38,14 @@ nav > ul > li > a {
 }
 
 main {
-    padding: 30px 145px;
+    padding: 30px;
 }
 
 .titre {
-    align-items: center;
     font-family: cursive;
     font-weight: bold;
     font-size: 28px;
 }
-
 nav > ul {
     display: flex; 
     gap: 16px;
@@ -59,22 +62,15 @@ li {
 }
 
 .hero {
-    display: flex;
+    width: 100%;
+    display: grid;
     align-items: center;
     background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45));
     box-shadow: 0 8px 24px rgba(255, 249, 249, 0.847);
     border-radius: 16px;
     margin-bottom: 16px;
-}
-
-.text_hero {
     color: white;
-    padding: 0 30px;
-}
-
-.image_hero {
-    width: 600px;
-    height: 430px;
+    padding: 30px;
 }
 
 .bouton_hero {
@@ -96,26 +92,41 @@ li {
 }
 
 .recommendation {
+    width: 100%;
+    height: 350px;
+    padding: 16px;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     list-style: none;
-    text-decoration-style: none;
-    gap: 18px;
-
+    gap: 30px;
 }
+
 
 article {
     border-radius: 24px;
-    width: 280px;
-    height: 350px;
+    width: 100%;
+    max-width: 600px;
     box-shadow: 8px 8px 0 rgba(255, 249, 249, 0.847);
     background: linear-gradient(90deg,rgba(23, 18, 1, 1) 0%, rgba(117, 104, 0, 1) 35%, rgba(255, 230, 71, 1) 100%);
 }
 
-.saviez-vous > p {
+.saviez-vous {
+    display: grid;
+    gap: 16px;
+}
+
+.bloc {
+    display: flex;
+    align-items: center;
     background-color: rgb(71, 69, 69);
     padding: 16px;
-    align-items: center;
+    height: 100px;
+}
+
+div > h2 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
 }
 
 
