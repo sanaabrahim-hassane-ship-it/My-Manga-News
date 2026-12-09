@@ -140,13 +140,14 @@ li {
 }
 
 article {
-    border-radius: 24px;
+    border-radius: 16px;
     box-shadow: 8px 8px 0 rgba(255, 249, 249, 0.847);
     display: block;
     padding: 24px;
-    background: #00000097;
+    background: rgba(71, 69, 69, 0.714);
     transition: background, transform 0.25s ease, box-shadow 0.25s ease;
 }
+
 article:hover {
     transform: translateY(-6px) scale(1.06) rotate(3deg);
 }
@@ -191,30 +192,37 @@ div>h2 {
     padding-bottom: 24px;
 }
 
-.bouton_plateformes {
-    background-color: rgba(168, 165, 160, 0.779);
-    border-radius: 16px;
+#plateformes {
+    color : white;
 }
-
-a>#plateformes {
-    color: #ffe647;
+#plateformes:hover {
+    color: black;
 }
-
-.streaming {
-    display: grid;
-    align-items: center;
-    justify-content: center;
-}
-.streaming:hover {
+.crunchyroll:hover {
     transform: translateY(-6px) scale(1.06);
+    background: #ff7b00;
+}
+.anime-sama:hover {
+    transform: translateY(-6px) scale(1.06);
+    background: #0088ff;
+}
+.mangas-io:hover {
+    transform: translateY(-6px) scale(1.06);
+    background: #00920c;
+}
+.disney:hover {
+    transform: translateY(-6px) scale(1.06);
+    background: #120063;
+}
+.kana:hover {
+    transform: translateY(-6px) scale(1.06);
+    background: #6b6404;
+}
+.glenat:hover {
+    transform: translateY(-6px) scale(1.06);
+    background: #ff0000;
 }
 
-
-.lecture {
-    display: grid;
-    align-items: center;
-    justify-content: center;
-}
 
 .about {
     display: grid;
@@ -246,32 +254,40 @@ a>#plateformes {
 
 .blue_lock:hover {
     background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    color: #ffe647;
 }
 
 .tomodachi_game:hover {
     background: linear-gradient(90deg, rgba(36, 25, 0, 1) 0%, rgba(117, 83, 4, 1) 35%, rgba(255, 179, 0, 1) 100%);
+    color: #ffe647;
 }
 
 .demon_slayer:hover {
     background: linear-gradient(90deg, rgba(36, 0, 0, 1) 0%, rgba(107, 3, 3, 1) 35%, rgba(255, 0, 0, 1) 100%);
+    color: #ffe647;
 }
 
 .jujutsu_kaisen:hover {
     background: linear-gradient(90deg, rgba(32, 0, 36, 1) 0%, rgba(101, 8, 117, 1) 35%, rgba(225, 0, 255, 1) 100%);
+    color: #ffe647;
 }
 
 .frieren:hover {
     background: linear-gradient(90deg, rgba(1, 45, 54, 1) 0%, rgba(6, 84, 99, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    color: #ffe647;
 }
 
 .death_note:hover {
     background: linear-gradient(90deg, rgba(36, 0, 0, 1) 0%, rgba(107, 3, 3, 1) 35%, rgba(207, 4, 4, 1) 100%);
+    color: #ffe647;
 }
 
 .monster:hover {
     background: linear-gradient(90deg, rgba(2, 36, 0, 1) 0%, rgba(4, 69, 3, 1) 35%, rgba(10, 173, 7, 1) 100%);
+    color: gold
 }
 
 .snk:hover {
     background: linear-gradient(90deg, rgba(54, 24, 1, 1) 0%, rgba(110, 50, 10, 1) 35%, rgba(199, 88, 4, 1) 100%);
+    color: gold
 }
