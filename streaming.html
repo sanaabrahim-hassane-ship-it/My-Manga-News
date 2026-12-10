@@ -8,25 +8,22 @@
         content="Page streaming, on affiche les différentes plateformes où on peut regarder et lire">
     <title>streaming_page</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
-    <header>
-        <div class="titre">
-            <p>
-                <a href="index.html">
-                    Manga-News
-                </a>
-            </p>
-        </div>
-
-        <nav>
-            <ul>
-                <li class="bouton"><a href="index.html">Accueil</a></li>
-                <li class="bouton"><a href="Bibliotheque.html">Bibliothèque</a></li>
-                <li class="bouton"><a href="streaming.html">streaming</a></li>
-                <li class="bouton"><a href="about.html">About</a></li>
-            </ul>
+    <header class="entete">
+        <h2 class="titre">
+            <a href="index.html">
+                Manga-News
+            </a>
+        </h2>
+        <button id="burger" type="button" aria-controls="menu" aria-expanded="false">☰ Menu</button>
+        <nav id="menu" class="menu">
+            <button><a href="index.html">Accueil</a></button>
+            <button><a href="Bibliotheque.html">Bibliothèque</a></button>
+            <button><a href="streaming.html">streaming</a></button>
+            <button><a href="about.html">About</a></button>
         </nav>
     </header>
 
@@ -97,6 +94,7 @@
 
     <footer>
         <p>Manga-News · Le site des news Manga & animés</p>
+        <button id="theme" class="bouton" type="button">thème</button>
     </footer>
 </body>
 

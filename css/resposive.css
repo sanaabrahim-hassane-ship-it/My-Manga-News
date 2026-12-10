@@ -1,0 +1,20 @@
+@media (max-width: 767px) {
+    #burger {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .entete {
+        flex-wrap: wrap;
+    }
+
+    .menu.ouverte {
+        display: flex;
+        margin-top: 16px;
+    }
+}

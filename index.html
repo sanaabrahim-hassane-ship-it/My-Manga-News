@@ -1,106 +1,113 @@
 <!DOCTYPE html>
 <html lang="fr">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Page accueil du site Manga-News">
-        <title>accueil_page</title>
-        <link rel="stylesheet" href="css/style.css">
-    </head>
-    <body>
-        <header>
-            <div class="titre">   
-                <p> 
-                    <a href="index.html">
-                        Manga-News
-                    </a>
-                </p>         
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Page accueil du site Manga-News">
+    <title>accueil_page</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/resposive.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="entete">
+        <h2 class="titre">
+            <a href="index.html">
+                Manga-News
+            </a>
+        </h2>
+        <button id="burger" type="button" aria-controls="menu" aria-expanded="false">☰ Menu</button>
+        <nav id="menu" class="menu">
+            <button><a href="index.html">Accueil</a></button>
+            <button><a href="Bibliotheque.html">Bibliothèque</a></button>
+            <button><a href="streaming.html">streaming</a></button>
+            <button><a href="about.html">About</a></button>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="hero">
+            <h1><strong>Votre sanctuaire dédié aux <br> Mangas & Animés</strong></h1>
+            <p> Explorez des centaines de séries classées sur nos étagères
+                numériques, découvrez les dernières <br> sorties éditoriales françaises et
+                trouvez instantanément où lire et regarder vos œuvres favorites légalement.
+            </p>
+            <div class="bouton_hero">
+                <button><a href="Bibliotheque.html">Explorer la Bibliotheque</a></button>
+                <button><a href="streaming.html">Guide streaming & Lecture</a></button>
             </div>
+        </div>
 
-            <nav>
-                <ul>
-                    <li class="bouton"><a href="index.html">Accueil</a></li>
-                    <li class="bouton"><a href="Bibliotheque.html">Bibliothèque</a></li>
-                    <li class="bouton"><a href="streaming.html">streaming</a></li>
-                    <li class="bouton"><a href="about.html">About</a></li>
-                </ul>
-            </nav>
-        </header>
-
-        <main>
-
-            <div class="hero">
-                <h1><strong>Votre sanctuaire dédié aux <br> Mangas & Animés</strong></h1>
-                <p> Explorez des centaines de séries classées sur nos étagères 
-                    numériques, découvrez les dernières <br> sorties éditoriales françaises et 
-                    trouvez instantanément où lire et regarder vos œuvres favorites légalement.
-                </p>
-                <div class="bouton_hero">
-                    <button class="bouton"><a href="Bibliotheque.html">Explorer la Bibliotheque</a></button>
-                    <button class="bouton"><a href="streaming.html">Guide streaming & Lecture</a></button>
+        <div class="text_recommendation">
+            <h3>Selection à la Une de la Bibliothèque</h3>
+            <a href="Bibliotheque.html">Voir tout le catalogue →</a>
+        </div>
+        <section class="recommendation">
+            <article class="blue_lock">
+                <div class="logo">
+                    <h2>鎖</h2>
                 </div>
-            </div>
-
-            <div class="text_recommendation">
-                <h3>Selection à la Une de la Bibliothèque</h3>
-                <h4><a href="Bibliotheque.html">Voir tout le catalogue →</a></h4>
-            </div>
-            <section class="recommendation">
-                <article class="blue_lock">
-                    <div class="logo">
-                        <h2>鎖</h2>
-                    </div>
-                    <div class="manga_details">
-                        <p>Muneyuki Kaneshiro</p>
-                        <h4>Blue Lock</h4> <hr>
-                    </div>
-                </article>
-
-                <article class="death_note">
-                    <div class="logo">
-                        <h2>死</h2>
-                    </div>
-                    <div class="manga_details">
-                        <p>Tsugumi Ohba</p>
-                        <h4>Death Note</h4> <hr>
-                    </div>
-                </article>
-                
-                <article class="jujutsu_kaisen">
-                    <div class="logo">
-                        <h2>呪</h2>
-                    </div>
-                    <div class="manga_details">
-                        <p>Gege Akutami</p>
-                        <h4>Jujutsu Kaisen</h4> <hr>
-                    </div>
-                </article>
-
-                <article class="tomodachi_game">
-                    <div class="logo">
-                        <h2>友</h2>
-                    </div>
-                    <div class="manga_details">
-                        <p>Mikoto Yamaguchi</p>
-                        <h4>Tomodachi Game</h4> <hr>
-                    </div>
-                </article>
-            </section>
-            <div>
-                <h2 id="saviez-vous">Le Saviez-vous ?</h2>
-            </div>
-
-            <aside class="saviez-vous">
-                <div class="bloc">Le mot "Manga" a été popularisé par l'artiste <strong id="autre"> "Hokusai"</strong> 
-                    au début du 19ème siècle ?
+                <div class="manga_details">
+                    <p>Muneyuki Kaneshiro</p>
+                    <h4>Blue Lock</h4>
+                    <hr>
                 </div>
+            </article>
 
-                <div class="bloc">Le premier film d'animation japonaise <strong id="autre">"katsudo Shashin"</strong>ne dure que 3 seconde ?
-                </div>     
-            </aside>
-        </main>
-        <footer>
-            <p>Manga-News · Le site des news Manga & animés</p>
-        </footer>
-    </body>
+            <article class="death_note">
+                <div class="logo">
+                    <h2>死</h2>
+                </div>
+                <div class="manga_details">
+                    <p>Tsugumi Ohba</p>
+                    <h4>Death Note</h4>
+                    <hr>
+                </div>
+            </article>
+
+            <article class="jujutsu_kaisen">
+                <div class="logo">
+                    <h2>呪</h2>
+                </div>
+                <div class="manga_details">
+                    <p>Gege Akutami</p>
+                    <h4>Jujutsu Kaisen</h4>
+                    <hr>
+                </div>
+            </article>
+
+            <article class="tomodachi_game">
+                <div class="logo">
+                    <h2>友</h2>
+                </div>
+                <div class="manga_details">
+                    <p>Mikoto Yamaguchi</p>
+                    <h4>Tomodachi Game</h4>
+                    <hr>
+                </div>
+            </article>
+        </section>
+        <div>
+            <h2 id="saviez-vous">Le Saviez-vous ?</h2>
+        </div>
+
+        <aside class="saviez-vous">
+            <div class="bloc">Le mot "Manga" a été popularisé par l'artiste <strong class="autre"> "Hokusai"</strong>
+                au début du 19ème siècle ?
+            </div>
+
+            <div class="bloc">Le premier film d'animation japonaise <strong class="autre">"katsudo Shashin"</strong>ne
+                dure que 3 seconde ?
+            </div>
+        </aside>
+    </main>
+    <footer>
+        <p>Manga-News · Le site des news Manga & animés</p>
+        <button id="theme" type="button">thème</button>
+    </footer>
+</body>
+
 </html>

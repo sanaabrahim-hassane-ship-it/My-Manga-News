@@ -2,7 +2,7 @@
     box-sizing: border-box;
 }
 
-#autre {
+.autre {
     color: #ffe647;
 }
 
@@ -15,10 +15,36 @@ body {
     margin: 0;
     font-family: Verdana, sans-serif;
     color: #ffffff;
-    background-color: #050505;
+    background-color: #141323;
+    transition: background .65s, color .65s
 }
 
-header {
+body.dark {
+    background-color: #ffffff;
+    color: #080808;
+}
+
+body.dark a {
+    color: #ffe647;
+    font-weight: bold;
+}
+
+body.dark button {
+    background: black;
+    color: #ffe647;
+}
+
+body.dark .hero {
+    box-shadow:  0 25px 25px rgba(14, 13, 13, 0.847);
+    color: white;
+}
+
+body.dark article {
+    box-shadow:  25px 25px 25px black;
+    color: white;
+}
+
+.entete {
     width: 100%;
     padding: 0 34px;
     display: flex;
@@ -48,11 +74,6 @@ button>a {
     text-decoration: none;
 }
 
-nav>ul>li>a {
-    color: #000000;
-    text-decoration: none;
-}
-
 main {
     max-width: 1300px;
     margin: 0 auto;
@@ -65,25 +86,17 @@ main {
     font-size: 28px;
 }
 
-nav>ul {
+.menu {
     display: flex;
     gap: 16px;
     list-style: none;
-}
-
-li {
-    font-weight: bold;
-    display: inline-block;
-    border-radius: 10px;
-    padding: 12px;
-    font-size: 13px;
 }
 
 .hero {
     width: 100%;
     display: grid;
     align-items: center;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45));
+    background-image: linear-gradient(rgb(7, 7, 7), rgba(0, 0, 0, 0.45));
     box-shadow: 0 8px 24px rgba(255, 249, 249, 0.847);
     border-radius: 16px;
     margin-bottom: 16px;
@@ -96,19 +109,16 @@ li {
     padding-top: 24px;
 }
 
-.bouton_hero>button {
-    font-size: 16px;
+button {
+    font-size: 14px;
     border-radius: 10px;
     padding: 12px;
     font-weight: bold;
-}
-
-.bouton {
     background: #ffe647;
     transition: background .2s, transform 0.25s ease;
 }
 
-.bouton:hover {
+button:hover {
     background: #efeeeb;
     transform: translateY(-6px) scale(1.01);
 }
@@ -144,7 +154,7 @@ article {
     box-shadow: 8px 8px 0 rgba(255, 249, 249, 0.847);
     display: block;
     padding: 24px;
-    background: rgba(71, 69, 69, 0.714);
+    background: rgba(2, 2, 2, 0.714);
     transition: background, transform 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -193,31 +203,38 @@ div>h2 {
 }
 
 #plateformes {
-    color : white;
+    color: white;
 }
+
 #plateformes:hover {
     color: black;
 }
+
 .crunchyroll:hover {
     transform: translateY(-6px) scale(1.06);
     background: #ff7b00;
 }
+
 .anime-sama:hover {
     transform: translateY(-6px) scale(1.06);
     background: #0088ff;
 }
+
 .mangas-io:hover {
     transform: translateY(-6px) scale(1.06);
     background: #00920c;
 }
+
 .disney:hover {
     transform: translateY(-6px) scale(1.06);
     background: #120063;
 }
+
 .kana:hover {
     transform: translateY(-6px) scale(1.06);
     background: #6b6404;
 }
+
 .glenat:hover {
     transform: translateY(-6px) scale(1.06);
     background: #ff0000;
@@ -228,6 +245,7 @@ div>h2 {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     box-shadow: 0 8px 24px rgba(255, 249, 249, 0.847);
+    background-color: black;
     border-radius: 16px;
     padding: 16px;
     gap: 12px;
@@ -250,6 +268,15 @@ div>h2 {
     padding: 24px;
     color: rgb(255, 255, 255);
     text-align: justify;
+}
+
+#burger {
+    background: #DDF849;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: none;
 }
 
 .blue_lock:hover {
