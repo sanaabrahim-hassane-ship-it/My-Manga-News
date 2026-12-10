@@ -8,7 +8,8 @@
     <title>accueil_page</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
-    <script src="script.js" defer></script>
+    <script src="javascript/script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 </head>
 
 <body>
@@ -63,7 +64,7 @@
                 </div>
                 <div class="manga_details">
                     <p>Tsugumi Ohba</p>
-                    <h4>Death Note</h4>
+                    <p>Death Note</p>
                     <hr>
                 </div>
             </article>
@@ -74,7 +75,7 @@
                 </div>
                 <div class="manga_details">
                     <p>Gege Akutami</p>
-                    <h4>Jujutsu Kaisen</h4>
+                    <p>Jujutsu Kaisen</p>
                     <hr>
                 </div>
             </article>
@@ -85,29 +86,63 @@
                 </div>
                 <div class="manga_details">
                     <p>Mikoto Yamaguchi</p>
-                    <h4>Tomodachi Game</h4>
+                    <p>Tomodachi Game</p>
                     <hr>
                 </div>
             </article>
         </section>
-        <div>
-            <h2 id="saviez-vous">Le Saviez-vous ?</h2>
+
+        <div id="saviez-vous">
+            <h2 class="bloc"><span>Le Saviez-vous ?</span></h2>
         </div>
 
-        <aside class="saviez-vous">
-            <div class="bloc">
-                <p>Le mot "Manga" a été popularisé par l'artiste <strong class="autre"> "Hokusai"</strong>
-                    au début du 19ème siècle ?
-                </p>
-            </div>
-
-            <div class="bloc">
-                <p>Le premier film d'animation japonaise <strong class="autre">"katsudo Shashin"</strong>ne
-                    dure que 3 seconde ?
-                </p>
-            </div>
+        <aside>
+            <section class="saviez-vous">
+                <aside class="bloc">
+                    <p>Le mot "Manga" a été popularisé par l'artiste <strong class="autre"> "Hokusai"</strong>
+                        au début du 19ème siècle ?
+                    </p>
+                </aside>
+                <aside class="bloc">
+                    <p>Le premier film d'animation japonaise <strong class="autre">"katsudo Shashin"</strong>ne
+                        dure que 3 seconde ?
+                    </p>
+                </aside>
+                <aside class="bloc">
+                    <p>Savais tu que l'auteur du manga l'attaque des titans <strong class="autre"> "Hajime
+                            Isayama"</strong>
+                        a vecu un accident qui lui a inspiré le manga Attaque des Titans?
+                    </p>
+                </aside>
+                <aside class="bloc">
+                    <p>Savais tu que le manga <strong class="autre">"Death note"</strong>etait de base, censé se
+                        terminer avec la mort de L ?
+                    </p>
+                </aside>
+            </section>
+        </aside>
+        <h2 class="bloc"><span>FAQ</h2></span>
+        <aside class="faq">
+            <details open>
+                <summary>Quel genre de manga lis tu le plus ?</summary>
+                <ul>
+                    <li>Action</li>
+                    <li>Fantaisie</li>
+                    <li>Mystère</li>
+                </ul>
+            </details>
+            <details open>
+                <summary>Quel genre de manga lis tu le plus ?</summary>
+                <ul>
+                    <li>Action</li>
+                    <li>Fantaisie</li>
+                    <li>Mystère</li>
+                </ul>
+            </details>
         </aside>
     </main>
+
+
     <footer>
         <p>Manga-News · Le site des news Manga & animés</p>
         <button id="theme" type="button">thème</button>
