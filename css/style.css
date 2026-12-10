@@ -162,7 +162,8 @@ article:hover {
 }
 
 .saviez-vous {
-    display: grid;
+    display: flex;
+    flex-direction: column;
     gap: 16px;
     padding-bottom: 24px;
 }
@@ -173,10 +174,9 @@ article:hover {
 
 .bloc {
     display: flex;
-    align-items: center;
+    flex-direction: column;
     background-color: rgba(71, 69, 69, 0.714);
     padding: 16px;
-    height: 100px;
 }
 
 div>h2 {
