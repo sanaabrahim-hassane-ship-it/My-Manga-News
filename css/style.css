@@ -143,7 +143,6 @@ button:hover {
 .etagere {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    grid-template-rows: repeat(2, 1fr);
     list-style: none;
     gap: 30px;
     padding-bottom: 24px;
@@ -196,7 +195,6 @@ div>h2 {
 .plateformes {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(2, 1fr);
     list-style: none;
     gap: 30px;
     padding-bottom: 24px;
@@ -227,7 +225,7 @@ div>h2 {
 
 .disney:hover {
     transform: translateY(-6px) scale(1.06);
-    background: #120063;
+    background: #120063; 
 }
 
 .kana:hover {
