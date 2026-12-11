@@ -8,8 +8,7 @@
     <title>accueil_page</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
-    <script src="javascript/script.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
 </head>
 
 <body>
@@ -29,7 +28,6 @@
     </header>
 
     <main>
-
         <div class="hero">
             <h1><strong>Votre sanctuaire dédié aux <br> Mangas & Animés</strong></h1>
             <p> Explorez des centaines de séries classées sur nos étagères
@@ -43,8 +41,8 @@
         </div>
 
         <div class="text_recommendation">
-            <h4>Selection à la Une de la Bibliothèque</h4>
-            <h4><a href="Bibliotheque.html">Voir tout le catalogue →</a></h4>
+            <p>Selection à la Une de la Bibliothèque</p>
+            <a class="voir_tout" href="Bibliotheque.html">Voir tout le catalogue →</a>
         </div>
         <section class="recommendation">
             <article class="blue_lock">
@@ -91,61 +89,66 @@
                 </div>
             </article>
         </section>
-
-        <div id="saviez-vous">
-            <h2 class="bloc"><span>Le Saviez-vous ?</span></h2>
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/image_test2.jpg" alt="Illustration 1"></div>
+                <div class="swiper-slide"><img src="img/about_image.jpg" alt="Illustration 2"></div>
+                <div class="swiper-slide"><img src="img/img3.jpg" alt="Illustration 3"></div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
         </div>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script src="javascript/script.js"></script>
+        <h2 id="saviez-vous"><span>Le Saviez-vous ?</span></h2>
 
-        <aside>
-            <section class="saviez-vous">
-                <aside class="bloc">
-                    <p>Le mot "Manga" a été popularisé par l'artiste <strong class="autre"> "Hokusai"</strong>
-                        au début du 19ème siècle ?
-                    </p>
-                </aside>
-                <aside class="bloc">
-                    <p>Le premier film d'animation japonaise <strong class="autre">"katsudo Shashin"</strong>ne
-                        dure que 3 seconde ?
-                    </p>
-                </aside>
-                <aside class="bloc">
-                    <p>Savais tu que l'auteur du manga l'attaque des titans <strong class="autre"> "Hajime
-                            Isayama"</strong>
-                        a vecu un accident qui lui a inspiré le manga Attaque des Titans?
-                    </p>
-                </aside>
-                <aside class="bloc">
-                    <p>Savais tu que le manga <strong class="autre">"Death note"</strong>etait de base, censé se
-                        terminer avec la mort de L ?
-                    </p>
-                </aside>
-            </section>
+        <aside class="saviez-vous">
+            <aside class="bloc">
+                <p>Le mot "Manga" a été popularisé par l'artiste <span> "Hokusai"</span>
+                    au début du 19ème siècle ?
+                </p>
+            </aside>
+            <aside class="bloc">
+                <p>Le premier film d'animation japonaise <span>"katsudo Shashin"</span>ne
+                    dure que 3 seconde ?
+                </p>
+            </aside>
+            <aside class="bloc">
+                <p>Savais tu que l'auteur du manga l'attaque des titans <span> "Hajime
+                        Isayama"</span>
+                    a vecu un accident qui lui a inspiré le manga Attaque des Titans?
+                </p>
+            </aside>
+            <aside class="bloc">
+                <p>Savais tu que le manga <span>"Death note"</span>etait de base, censé se
+                    terminer avec la mort de L ?
+                </p>
+            </aside>
         </aside>
-        <h2 class="bloc"><span>FAQ</h2></span>
-        <aside class="faq">
-            <details open>
-                <summary>Quel genre de manga lis tu le plus ?</summary>
-                <ul>
-                    <li>Action</li>
-                    <li>Fantaisie</li>
-                    <li>Mystère</li>
-                </ul>
+
+        <h2 id="faq"><span>FAQ</h2></span>
+        <aside class="bloc">
+            <details class="faq" open>
+                <summary>A quelle fréquence sorte les nouveaux chapitres ?</summary>
+                <p>tous nos articles sont mis à jour hebdomadairement</p>
             </details>
-            <details open>
-                <summary>Quel genre de manga lis tu le plus ?</summary>
-                <ul>
-                    <li>Action</li>
-                    <li>Fantaisie</li>
-                    <li>Mystère</li>
-                </ul>
+
+            <details class="faq" open>
+                <summary> Les œuvres proposées sont-elles officielles et sous licence ?</summary>
+                <p>toutes les oeuvres proposées sont sous licence</p>
             </details>
         </aside>
+
     </main>
-
-
+    <div class="bouton_theme">
+        <button id="theme" class="bouton" type="button">thème</button>
+    </div>
     <footer>
         <p>Manga-News · Le site des news Manga & animés</p>
-        <button id="theme" type="button">thème</button>
+        <p><a href="mentions.html">Mentions légales</a>
+            <a href="mailto:contact@manga-news.fr">contact@manga-news.fr</a>
+        </p>
     </footer>
 </body>
 

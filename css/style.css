@@ -2,10 +2,6 @@
     box-sizing: border-box;
 }
 
-.autre {
-    color: #ffe647;
-}
-
 span {
     color: #ffe647;
 }
@@ -15,9 +11,6 @@ img {
     height: auto;
 }
 
-p {
-    text-align: justify;
-}
 
 body {
     margin: 0;
@@ -46,9 +39,11 @@ body.dark .hero {
     box-shadow: 0 25px 25px rgba(14, 13, 13, 0.847);
     color: white;
 }
+
 body.dark details {
     color: white;
 }
+
 body.dark article {
     box-shadow: 25px 25px 25px black;
     color: white;
@@ -58,8 +53,17 @@ body.dark p {
     color: white;
 }
 
+body.dark .faq {
+    color: black;
+    font-weight: bold;
+}
+
+body.dark span {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+
 .entete {
-    width: 100%;
     padding: 0 34px;
     display: flex;
     justify-content: space-between;
@@ -68,11 +72,8 @@ body.dark p {
 }
 
 footer {
-    width: 100%;
-    padding: 0 34px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    padding: 10px 34px;
+    text-align: center;
     color: #ffe647;
     background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url(../img/image_test2.jpg);
     font-weight: bold;
@@ -174,10 +175,8 @@ article:hover {
     transform: translateY(-6px) scale(1.06) rotate(3deg);
 }
 
-aside {
-    display: flex;
-    gap: 16px;
-    padding-bottom: 24px;
+#faq {
+    padding-top: 16px;
 }
 
 .saviez-vous {
@@ -189,17 +188,9 @@ aside {
 .bloc {
     display: flex;
     flex-direction: column;
-    background-color: rgba(71, 69, 69, 0.714);
-    padding: 16px;
-}
-
-.faq {
-    display: flex;
-    flex-direction: column;
     background-image: linear-gradient(rgb(7, 7, 7), rgba(0, 0, 0, 0.45));
-    padding: 16px;
     box-shadow: 0 8px 24px rgba(255, 249, 249, 0.847);
-    border-radius: 16px;
+    padding: 16px;
 }
 
 .logo {
@@ -223,6 +214,20 @@ aside {
 
 #plateformes:hover {
     color: black;
+}
+
+.bouton_theme {
+    display: flex;
+    justify-content: end;
+}
+
+.faq {
+    font-size: 20px;
+}
+
+
+#saviez-vous {
+    padding: 16px;
 }
 
 .crunchyroll:hover {
@@ -252,7 +257,7 @@ aside {
 
 .glenat:hover {
     transform: translateY(-6px) scale(1.06);
-    background: #ff0000;
+    background: #F9241E;
 }
 
 
@@ -260,7 +265,7 @@ aside {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     box-shadow: 0 8px 24px rgba(255, 249, 249, 0.847);
-    background-color: black;
+    background-image: linear-gradient(rgb(7, 7, 7), rgba(0, 0, 0, 0.45));
     border-radius: 16px;
     padding: 16px;
     gap: 12px;
@@ -282,28 +287,14 @@ aside {
 .about_paragraphe {
     padding: 24px;
     color: rgb(255, 255, 255);
-    text-align: justify;
 }
 
 #burger {
-    background: #DDF849;
     padding: 10px 15px;
     border: none;
     border-radius: 6px;
     cursor: pointer;
     display: none;
-}
-
-.swiper {
-    max-width: 800px;
-    --swiper-theme-color: #4B00EB;
-}
-
-.swiper-slide img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 16/9;
-    object-fit: cover;
 }
 
 .blue_lock:hover {
@@ -344,4 +335,17 @@ aside {
 .snk:hover {
     background: linear-gradient(90deg, rgba(54, 24, 1, 1) 0%, rgba(110, 50, 10, 1) 35%, rgba(199, 88, 4, 1) 100%);
     color: gold
+}
+
+.swiper {
+    max-width: 800px;
+    --swiper-theme-color: #4B00EB;
+    padding: 24px;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 21/9;
+    object-fit: cover;
 }

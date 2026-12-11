@@ -42,6 +42,14 @@
     p {
         font-size: 10px;
     }
+
+    .faq {
+        font-size: 12px;
+    }
+
+    .voir_tout {
+        font-size: 8px;
+    }
     article {
         padding: 16px;
     }
@@ -52,13 +60,26 @@
         grid-template-columns: repeat(2, 1fr);
     }
 
-    aside {
-        display : grid;
-        grid-template-columns: repeat(1, 1fr);
-    }
-
     .recommendation {
         display: grid;
         grid-template-columns: repeat(1, 1fr);
+    }
+
+    article:hover {
+        transform: translateY(-6px) scale(1.06);
+    }
+
+    .about {
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 8px 24px rgba(255, 249, 249, 0.847);
+        background-image: linear-gradient(rgb(7, 7, 7), rgba(0, 0, 0, 0.45));
+        border-radius: 16px;
+        padding: 16px;
+    }
+
+    .hero_about {
+        overflow: hidden;
+        margin: 0;
     }
 }
